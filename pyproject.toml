@@ -4,8 +4,6 @@
 [build-system]
 requires = ["setuptools>=68.2,<83", "wheel"]
 
-
-
 # START-MARKER-MANUAL-CONFIG
 # Anything from here until END-MARKER-MANUAL-CONFIG
 # will be kept by plone.meta
@@ -25,7 +23,7 @@ classifiers = [
     "Framework :: Zope :: 5",
     "Operating System :: OS Independent",
     "Programming Language :: Python",
-    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
